@@ -28,6 +28,11 @@
   .package { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 40px; }
   .logo-box { background: #ffffff; padding: 28px 20px; text-align: center; }
   .logo-box img { max-width: 100%; width: 300px; height: auto; display: inline-block; }
+
+  /* Product image */
+  .product-image { width: 100%; background: #111; }
+  .product-image img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; }
+
   .details { padding: 30px 28px 34px; }
   .top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
   .top h2 { margin: 0; font-size: 1.5rem; letter-spacing: -.3px; }
@@ -71,11 +76,14 @@
     <p>We run your ads on Facebook, Instagram, Pinterest and Snapchat, so you can focus on your business.</p>
   </section>
 
-  <!-- To take card payments, replace the mailto: address in the button below
-       with your Stripe Payment Link (for example https://buy.stripe.com/xxxxx). -->
   <section class="package" id="package">
     <div class="logo-box">
       <img src="images/package-logo.png" alt="Standard Package - Marketing Promotion">
+    </div>
+
+    <!-- PRODUCT IMAGE: replace the src with your image file -->
+    <div class="product-image">
+      <img src="images/product-image.jpg" alt="30-Day Starter Promotion Package">
     </div>
 
     <div class="details">
@@ -117,8 +125,9 @@
         <tr><td><strong>Total</strong></td><td><strong>$800</strong></td></tr>
       </table>
 
-      <a class="btn" href="mailto:kjlsmarketingasistance@gmail.com?subject=Order%20-%2030-Day%20Starter%20Promotion%20Package%20(%24800)">Order the Starter Package</a>
-      <p class="note">Click to email us your order and we'll reply with payment details.</p>
+      <!-- STRIPE PAYMENT LINK -->
+      <a class="btn" href="https://buy.stripe.com/3cI6oG6b3b3m7Pl6069oc01">Buy the Starter Package - $800</a>
+      <p class="note">Secure checkout powered by Stripe.</p>
     </div>
   </section>
 
