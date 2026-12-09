@@ -26,12 +26,8 @@
   .hero p { color: var(--muted); margin: 0 auto; max-width: 520px; font-size: 1.05rem; }
 
   .package { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 40px; }
-  .logo-box { background: #ffffff; padding: 28px 20px; text-align: center; }
+  .logo-box { background: #ffffff; padding: 28px 20px; text-align: center; color: #0d4a74; font-weight: 700; }
   .logo-box img { max-width: 100%; width: 300px; height: auto; display: inline-block; }
-
-  /* Product image */
-  .product-image { width: 100%; background: #111; }
-  .product-image img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; }
 
   .details { padding: 30px 28px 34px; }
   .top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
@@ -45,7 +41,6 @@
   ul.features li { padding: 11px 0 11px 30px; border-bottom: 1px solid var(--line); position: relative; }
   ul.features li:last-child { border-bottom: 0; }
   ul.features li::before { content: "\2713"; position: absolute; left: 0; top: 11px; color: var(--gold); font-weight: 700; }
-  ul.features li span { color: var(--muted); }
 
   table { width: 100%; border-collapse: collapse; }
   td { padding: 9px 0; border-bottom: 1px solid var(--line); }
@@ -77,13 +72,12 @@
   </section>
 
   <section class="package" id="package">
-    <div class="logo-box">
-      <img src="images/package-logo.png" alt="Standard Package - Marketing Promotion">
-    </div>
 
-    <!-- PRODUCT IMAGE: replace the src with your image file -->
-    <div class="product-image">
-      <img src="images/product-image.jpg" alt="30-Day Starter Promotion Package">
+    <!-- LOGO: file must be named package-logo.png and sit in the SAME folder as this HTML file -->
+    <div class="logo-box">
+      <img src="package-logo.png"
+           alt="Standard Package - Marketing Promotion"
+           onerror="this.style.display='none'; this.parentNode.appendChild(document.createTextNode('Standard Package - Marketing Promotion'));">
     </div>
 
     <div class="details">
